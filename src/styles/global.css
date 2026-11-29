@@ -176,6 +176,14 @@ a.card:hover { transform: translateY(-2px); box-shadow: 0 10px 24px rgba(59,42,3
   background: #fff; border: 1px dashed var(--tan); border-radius: var(--radius); padding: 24px; text-align: center;
 }
 .map-frame img { width: 100%; max-width: 420px; margin: 0 auto 12px; }
+.island-map { border-style: solid; padding: 12px; }
+#islands-map { height: 520px; border-radius: 10px; margin-bottom: 12px; z-index: 0; }
+.island-pin span {
+  display: flex; align-items: center; justify-content: center; width: 30px; height: 30px;
+  border-radius: 50%; background: var(--terracotta); color: #fff; border: 2px solid #fff;
+  font-weight: 700; font-size: 14px; box-shadow: 0 1px 4px rgba(0,0,0,.35);
+}
+@media (max-width: 640px) { #islands-map { height: 400px; } }
 
 /* News */
 .post-list { display: grid; gap: 20px; }
