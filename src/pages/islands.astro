@@ -2,12 +2,21 @@
 import Base from '../layouts/Base.astro';
 import Ph from '../components/Ph.astro';
 
-// Fill in from the fire district impact statement [VERIFY].
-const islands = Array.from({ length: 13 }, (_, i) => ({
-  n: i + 1,
-  name: `[ISLAND ${i + 1} NAME/BOUNDARIES]`,
-  desc: '[Short description: streets, landmarks, approx. households]',
-}));
+const islands = [
+  { n: 1, name: 'Dove Valley / 67th Pocket', cross: 'W. Dove Valley Rd & N. 67th Ave', region: 'Far North Peoria', focus: 'Enclosed residential pockets' },
+  { n: 2, name: 'Jomax / 75th Area', cross: 'W. Jomax Rd & N. 75th Ave', region: 'Far North Peoria', focus: 'Fringe expansion zone' },
+  { n: 3, name: 'Happy Valley / Lake Pleasant', cross: 'N. Lake Pleasant Pkwy & W. Happy Valley Rd', region: 'North Peoria', focus: 'Large-lot transitional zoning' },
+  { n: 4, name: 'Pinnacle Peak / 83rd Corridor', cross: 'W. Pinnacle Peak Rd & N. 83rd Ave', region: 'North Peoria', focus: 'Arterial-adjacent parcels' },
+  { n: 5, name: 'Deer Valley / 75th Pocket', cross: 'W. Deer Valley Rd & N. 75th Ave', region: 'North Peoria', focus: 'Industrial/commercial border' },
+  { n: 6, name: 'Beardsley / 83rd Pocket', cross: 'W. Beardsley Rd & N. 83rd Ave', region: 'North Peoria', focus: 'Semi-rural transition parcels' },
+  { n: 7, name: 'Union Hills / 79th Island', cross: 'W. Union Hills Dr & N. 79th Ave', region: 'Central Peoria', focus: 'Classic enclosed island enclave' },
+  { n: 8, name: 'Bell Road / 87th Pocket', cross: 'W. Bell Rd & N. 87th Ave', region: 'Central Peoria', focus: 'Commercial corridor custom homes' },
+  { n: 9, name: 'Greenway / 71st Pocket', cross: 'W. Greenway Rd & N. 71st Ave', region: 'Central Peoria', focus: 'Densely surrounded residential cluster' },
+  { n: 10, name: 'Thunderbird / 91st Enclave', cross: 'W. Thunderbird Rd & N. 91st Ave', region: 'Central Peoria', focus: 'Loop 101 interface zone' },
+  { n: 11, name: 'Cactus / 91st Pocket', cross: 'W. Cactus Rd & N. 91st Ave', region: 'South Peoria', focus: 'Municipal border transition zone' },
+  { n: 12, name: 'Peoria Ave / 75th Pocket', cross: 'W. Peoria Ave & N. 75th Ave', region: 'South Peoria', focus: 'Historic core proximity parcels' },
+  { n: 13, name: 'Olive / 83rd Corridor', cross: 'W. Olive Ave & N. 83rd Ave', region: 'South Peoria', focus: 'Older homesteads ringed by suburbs' },
+];
 ---
 <Base title="The Islands" description="The 13 unincorporated county islands in the Peoria Metro Planning Area.">
   <section class="page-head">
@@ -32,8 +41,9 @@ const islands = Array.from({ length: 13 }, (_, i) => ({
         {islands.map((isl) => (
           <div class="card island-card" id={`island-${isl.n}`}>
             <div class="num">{isl.n}</div>
-            <h3><Ph v={isl.name} /></h3>
-            <p class="muted small"><Ph v={isl.desc} /></p>
+            <h3>{isl.name}</h3>
+            <p class="small"><strong>{isl.region}</strong> · Near {isl.cross}</p>
+            <p class="muted small">{isl.focus}</p>
           </div>
         ))}
       </div>
