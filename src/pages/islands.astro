@@ -1,7 +1,6 @@
 ---
 import { SITE } from '../site';
 import Base from '../layouts/Base.astro';
-import Ph from '../components/Ph.astro';
 
 const islands = [
   { n: 1, lat: 33.756, lng: -112.2018, name: 'Dove Valley / 67th Pocket', cross: 'W. Dove Valley Rd & N. 67th Ave', region: 'Far North Peoria', focus: 'Enclosed residential pockets' },
@@ -26,7 +25,7 @@ const pins = islands.map(({ n, lat, lng, name, cross }) => ({ n, lat, lng, name,
       <p class="eyebrow">The Islands</p>
       <h1>13 islands, one community</h1>
       <p class="lead">The Peoria MPA includes 13 unincorporated county islands. Each has its own shape and character.</p>
-      <p>All 13 were mapped in the recent fire district impact statement. <Ph v="[IMPACT STATEMENT LINK]" /></p>
+      <p>All 13 were mapped in the recent fire district impact statement.</p>
     </div>
   </section>
 
