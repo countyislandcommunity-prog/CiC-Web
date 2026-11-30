@@ -69,7 +69,7 @@ We live inside Peoria's planning area, but we are not part of the city. No city 
 
 CIC exists to fill that gap. Neighbors speak up together so every island is heard.
 
-CIC is [ENTITY STATUS].
+CIC is an informal group of county island residents who have come together to discuss options for fire and medical services in our community, raise awareness, share information, and gather feedback from our neighbors. We are loosely organized and do not currently have any formal legal status.
 
 ## Our area
 
@@ -358,7 +358,7 @@ Any resident of the 13 county islands in the Peoria MPA. [VERIFY eligibility rul
 No. We are nonpartisan.
 
 **What is CIC's legal status?**
-CIC is [ENTITY STATUS].
+CIC is an informal group of county island residents who have come together to discuss options for fire and medical services in our community, raise awareness, share information, and gather feedback from our neighbors. We are loosely organized and do not currently have any formal legal status.
 
 **Do I have fire coverage right now?**
 It depends on your home. [LINK OR INSTRUCTIONS]
