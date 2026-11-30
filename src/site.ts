@@ -30,7 +30,7 @@ import { GALLERY } from './gallery';
 export const NAV = [
   { label: 'Home', href: '/' },
   { label: 'About', href: '/about/' },
-  { label: 'The Islands', href: '/islands/' },
+  { label: 'The County Islands', href: '/islands/' },
   { label: 'Issues', href: '/issues/' },
   { label: 'News', href: '/news/' },
   ...(GALLERY.length ? [{ label: 'Gallery', href: '/gallery/' }] : []),
@@ -51,14 +51,14 @@ export const ANNOUNCEMENT = {
 // tag: the news tag whose posts are listed on the issue page.
 export const ISSUES = [
   { slug: 'health-safety', title: 'Fire and Medical Services', tag: 'Fire and Medical Services', blurb: 'Reliable fire and EMS coverage for every home.' },
-  { slug: 'tax-reform', title: 'Tax Reform', tag: 'Tax Reform', blurb: 'Clear answers about city sales tax charged to island residents.' },
+  { slug: 'tax-reform', title: 'Tax Reform', tag: 'Tax Reform', blurb: 'Clear answers about city sales tax charged to county island residents.' },
   { slug: 'water', title: 'Water', tag: 'Water', blurb: 'Dependable, fair water service.' },
   { slug: 'staying-a-county-island', title: 'Staying a County Island', tag: 'Annexation', blurb: 'Our choice, our voice.' },
 ];
 
 export const TAGS = ['Fire and Medical Services', 'Tax Reform', 'Water', 'Annexation', 'Events', 'Community'];
 
-// The 13 county islands. Used on the Islands page (blocks and map) and in the forms.
+// The 13 county islands. Used on the County Islands page (blocks and map) and in the forms.
 export const ISLAND_LIST = [
   { n: 1, lat: 33.756, lng: -112.2018, name: 'Dove Valley / 67th Pocket', cross: 'W. Dove Valley Rd & N. 67th Ave', region: 'Far North Peoria', focus: 'Enclosed residential pockets' },
   { n: 2, lat: 33.727, lng: -112.2206, name: 'Jomax / 75th Area', cross: 'W. Jomax Rd & N. 75th Ave', region: 'Far North Peoria', focus: 'Fringe expansion zone' },
@@ -66,7 +66,7 @@ export const ISLAND_LIST = [
   { n: 4, lat: 33.698, lng: -112.2376, name: 'Pinnacle Peak / 83rd Corridor', cross: 'W. Pinnacle Peak Rd & N. 83rd Ave', region: 'North Peoria', focus: 'Arterial-adjacent parcels' },
   { n: 5, lat: 33.6835, lng: -112.2206, name: 'Deer Valley / 75th Pocket', cross: 'W. Deer Valley Rd & N. 75th Ave', region: 'North Peoria', focus: 'Industrial/commercial border' },
   { n: 6, lat: 33.669, lng: -112.2376, name: 'Beardsley / 83rd Pocket', cross: 'W. Beardsley Rd & N. 83rd Ave', region: 'North Peoria', focus: 'Semi-rural transition parcels' },
-  { n: 7, lat: 33.6545, lng: -112.2291, name: 'Union Hills / 79th Island', cross: 'W. Union Hills Dr & N. 79th Ave', region: 'Central Peoria', focus: 'Classic enclosed island enclave' },
+  { n: 7, lat: 33.6545, lng: -112.2291, name: 'Union Hills / 79th Island', cross: 'W. Union Hills Dr & N. 79th Ave', region: 'Central Peoria', focus: 'Classic enclosed county island enclave' },
   { n: 8, lat: 33.64, lng: -112.2465, name: 'Bell Road / 87th Pocket', cross: 'W. Bell Rd & N. 87th Ave', region: 'Central Peoria', focus: 'Commercial corridor custom homes' },
   { n: 9, lat: 33.6255, lng: -112.2112, name: 'Greenway / 71st Pocket', cross: 'W. Greenway Rd & N. 71st Ave', region: 'Central Peoria', focus: 'Densely surrounded residential cluster' },
   { n: 10, lat: 33.611, lng: -112.2554, name: 'Thunderbird / 91st Enclave', cross: 'W. Thunderbird Rd & N. 91st Ave', region: 'Central Peoria', focus: 'Loop 101 interface zone' },

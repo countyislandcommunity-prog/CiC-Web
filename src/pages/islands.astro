@@ -5,11 +5,11 @@ import Base from '../layouts/Base.astro';
 const islands = ISLAND_LIST;
 const pins = islands.map(({ n, lat, lng, name, cross }) => ({ n, lat, lng, name, cross }));
 ---
-<Base title="The Islands" description="The 13 unincorporated county islands in the Peoria Metro Planning Area.">
+<Base title="The County Islands" description="The 13 unincorporated county islands in the Peoria Metro Planning Area.">
   <section class="page-head">
     <div class="container">
-      <p class="eyebrow">The Islands</p>
-      <h1>13 islands, one community</h1>
+      <p class="eyebrow">The County Islands</p>
+      <h1>13 county islands, one community</h1>
       <p class="lead">The Peoria MPA includes 13 unincorporated county islands. Each has its own shape and character.</p>
     </div>
   </section>
@@ -23,7 +23,7 @@ const pins = islands.map(({ n, lat, lng, name, cross }) => ({ n, lat, lng, name,
       <figure class="map-frame island-map" style="margin:0 0 40px">
         <div id="islands-map" role="img" aria-label="Map of the Peoria area with numbered pins for the 13 county islands"></div>
         <figcaption class="muted small">
-          Pins mark the main cross streets for each island, not exact boundaries. Tap a pin for details.
+          Pins mark the main cross streets for each county island, not exact boundaries. Tap a pin for details.
         </figcaption>
       </figure>
 
@@ -40,7 +40,7 @@ const pins = islands.map(({ n, lat, lng, name, cross }) => ({ n, lat, lng, name,
 
       <div class="callout" style="margin-top:40px">
         <div>
-          <h3>Not sure which island you live in?</h3>
+          <h3>Not sure which county island you live in?</h3>
           <p>Send us your cross streets and we will help.</p>
           <p class="small muted">Phone: {SITE.phone}</p>
         </div>

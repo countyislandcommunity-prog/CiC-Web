@@ -5,7 +5,7 @@ import { SITE, ISLANDS } from '../site';
 <section class="section alt" id="newsletter">
   <div class="container narrow">
     <p class="eyebrow">Newsletter</p>
-    <h2>Get island news in your inbox</h2>
+    <h2>Get county island news in your inbox</h2>
     <p class="muted">No spam. Unsubscribe anytime.</p>
     <Form name="newsletter" submit="Subscribe" success="You're subscribed. Thanks for staying connected!">
       <div class="row-2">
@@ -19,7 +19,7 @@ import { SITE, ISLANDS } from '../site';
         </div>
       </div>
       <div class="field">
-        <label for="nl-island">Your island</label>
+        <label for="nl-island">Your county island</label>
         <select id="nl-island" name="island">
           <option value="">Choose one</option>
           {ISLANDS.map((i) => <option>{i}</option>)}

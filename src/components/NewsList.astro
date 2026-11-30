@@ -9,12 +9,12 @@ import { TAGS, tagSlug } from '../site';
 interface Props { page: Page<CollectionEntry<'news'>>; tag?: string }
 const { page, tag } = Astro.props;
 ---
-<Base title={tag ? `News: ${tag}` : 'News'} description="Updates from around the 13 islands: meetings, issue news, and neighbor stories.">
+<Base title={tag ? `News: ${tag}` : 'News'} description="Updates from around the 13 county islands: meetings, issue news, and neighbor stories.">
   <section class="page-head">
     <div class="container">
       <p class="eyebrow">News</p>
       <h1>{tag ? tag : 'News and updates'}</h1>
-      <p class="lead">Updates from around the 13 islands: meetings, issue news, and neighbor stories.</p>
+      <p class="lead">Updates from around the 13 county islands: meetings, issue news, and neighbor stories.</p>
       <ul class="tags" aria-label="Filter by topic" style="margin-top:16px">
         <li><a class:list={['tag', { active: !tag }]} href="/news/">All</a></li>
         {TAGS.map((t) => <li><a class:list={['tag', { active: t === tag }]} href={`/news/tag/${tagSlug(t)}/`}>{t}</a></li>)}
