@@ -37,7 +37,7 @@ date: 2026-11-15
 author: CIC Volunteers
 summary: One or two sentences for the news list.
 image: /images/your-photo.jpg   # optional, put the file in public/images/
-tags: [Events, Health & Safety]  # Health & Safety, Tax Reform, Water, Annexation, Events, Community
+tags: [Events, Fire and Medical Services]  # Fire and Medical Services, Tax Reform, Water, Annexation, Events, Community
 ---
 
 Post body...
