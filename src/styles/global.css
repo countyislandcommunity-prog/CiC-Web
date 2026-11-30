@@ -185,6 +185,13 @@ a.card:hover { transform: translateY(-2px); box-shadow: 0 10px 24px rgba(59,42,3
 }
 @media (max-width: 640px) { #islands-map { height: 400px; } }
 
+/* Dear Neighbor letter (home page) */
+.neighbor-letter { display: grid; grid-template-columns: 1fr 220px; gap: 32px; align-items: start; }
+.neighbor-letter-side { display: grid; gap: 12px; justify-items: center; text-align: center; position: sticky; top: 24px; }
+.neighbor-letter-side img { background: #fff; padding: 8px; border-radius: 10px; }
+.neighbor-letter-side .btn { width: 100%; justify-content: center; }
+@media (max-width: 760px) { .neighbor-letter { grid-template-columns: 1fr; } .neighbor-letter-side { position: static; } }
+
 /* Gallery */
 .gallery-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 20px; }
 .gallery-item { margin: 0; }
