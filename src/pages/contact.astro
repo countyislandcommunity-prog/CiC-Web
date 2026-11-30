@@ -22,7 +22,9 @@ const topics = ['General', 'Health & Safety', 'Tax Reform', 'Water', 'Annexation
           <li><strong>Email:</strong> <a href={`mailto:${SITE.email}`}>{SITE.email}</a></li>
           <li><strong>Phone:</strong> <Ph v={SITE.phone} /></li>
           <li><strong>Mail:</strong> <Ph v={SITE.mail} /></li>
-          <li><strong>Social:</strong> {SITE.social.length ? SITE.social.map((s) => <a href={s.href}>{s.label} </a>) : <Ph v="[SOCIAL LINKS]" />}</li>
+          {SITE.social.map((s) => (
+            <li>{s.href ? <a href={s.href} target="_blank" rel="noopener">{s.label}</a> : s.label}</li>
+          ))}
         </ul>
         <p class="muted small">Media inquiries: <a href={`mailto:${SITE.email}`}>{SITE.email}</a></p>
         <p class="note small">Sharing a bill or receipt? Please remove account numbers first.</p>

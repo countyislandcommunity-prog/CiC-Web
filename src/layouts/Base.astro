@@ -71,6 +71,9 @@ const year = new Date().getFullYear();
               <li>Email: <a href={`mailto:${SITE.email}`}>{SITE.email}</a></li>
               <li>Phone: <Ph v={SITE.phone} /></li>
               <li>Mail: <Ph v={SITE.mail} /></li>
+              {SITE.social.map((s) => (
+                <li>{s.href ? <a href={s.href} target="_blank" rel="noopener">{s.label}</a> : s.label}</li>
+              ))}
               <li><a href="/contact/">Contact form</a></li>
             </ul>
           </div>

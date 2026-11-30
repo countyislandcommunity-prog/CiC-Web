@@ -6,7 +6,11 @@ export const SITE = {
   email: 'countyislandcommunity@gmail.com',
   phone: 'Coming soon',
   mail: '8715 W. Calle Lejos, Peoria, AZ 85383',
-  social: [] as { label: string; href: string }[], // [SOCIAL LINKS]
+  // Leave href out to show a group by name only (no link).
+  social: [
+    { label: 'Facebook group', href: 'https://www.facebook.com/groups/1141649238722590/' },
+    { label: 'Nextdoor: County Island Community' },
+  ] as { label: string; href?: string }[],
   // Google Apps Script web app that writes form submissions to the CIC Google Sheet
   // (docs/forms-setup.md). PUBLIC_FORM_ENDPOINT in Vercel overrides it.
   formHandler: (import.meta.env.PUBLIC_FORM_ENDPOINT as string | undefined) ||

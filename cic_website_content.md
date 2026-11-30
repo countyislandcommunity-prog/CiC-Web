@@ -330,7 +330,8 @@ Every neighbor makes our voice stronger. Joining is [DUES OR FEE INFO].
 - **Email:** [CONTACT EMAIL]
 - **Phone:** Coming soon
 - **Mail:** 8715 W. Calle Lejos, Peoria, AZ 85383
-- **Social:** [SOCIAL LINKS]
+- **Facebook group:** https://www.facebook.com/groups/1141649238722590/
+- **Nextdoor:** County Island Community
 
 ### Contact form (spec for build)
 Fields: name (required), email (required), topic (dropdown: General, Health & Safety, Tax Reform, Water, Annexation, Media), message (required). Data goes to [FORM HANDLER].
