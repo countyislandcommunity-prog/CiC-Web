@@ -1,0 +1,33 @@
+---
+// Built only when there are photos in src/gallery/ (see src/gallery.ts).
+import { Image } from 'astro:assets';
+import Base from '../../layouts/Base.astro';
+import { GALLERY } from '../../gallery';
+
+export function getStaticPaths() {
+  return GALLERY.length ? [{ params: { slug: undefined } }] : [];
+}
+---
+<Base title="Gallery" description="Photos from County Island Community events.">
+  <section class="page-head">
+    <div class="container">
+      <p class="eyebrow">Gallery</p>
+      <h1>Photos from our events</h1>
+      <p class="lead">Neighbors meeting at the farmers' markets, town halls, and around the islands.</p>
+    </div>
+  </section>
+  <section class="section" style="padding-top:16px">
+    <div class="container">
+      <div class="gallery-grid">
+        {GALLERY.map((p) => (
+          <figure class="gallery-item">
+            <a href={p.image.src} target="_blank" rel="noopener">
+              <Image src={p.image} alt={p.caption || 'CIC event photo'} width={600} loading="lazy" />
+            </a>
+            {p.caption && <figcaption class="small muted">{p.caption}</figcaption>}
+          </figure>
+        ))}
+      </div>
+    </div>
+  </section>
+</Base>

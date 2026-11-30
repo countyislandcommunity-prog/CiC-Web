@@ -47,6 +47,10 @@ Post body...
 **What you can do:** ...
 ```
 
+## Gallery
+
+Put event photos in `src/gallery/` (see the README in that folder). The Gallery page and its menu link stay hidden until the first photo is added.
+
 ## Forms
 
 Join, Contact and Newsletter submissions go to the CIC Google Sheet (one tab per form) and are emailed to countyislandcommunity@gmail.com. The script is in `apps-script/Code.gs`, and its web app URL is `formHandler` in `src/site.ts`. Setup and update steps: [docs/forms-setup.md](docs/forms-setup.md). When changing the script, edit the existing deployment (pencil icon, New version) so the URL stays the same.

@@ -25,12 +25,15 @@ export const SITE = {
   },
 };
 
+import { GALLERY } from './gallery';
+
 export const NAV = [
   { label: 'Home', href: '/' },
   { label: 'About', href: '/about/' },
   { label: 'The Islands', href: '/islands/' },
   { label: 'Issues', href: '/issues/' },
   { label: 'News', href: '/news/' },
+  ...(GALLERY.length ? [{ label: 'Gallery', href: '/gallery/' }] : []),
   { label: 'FAQ', href: '/faq/' },
   { label: 'Contact', href: '/contact/' },
 ];
