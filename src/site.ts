@@ -5,7 +5,7 @@ export const SITE = {
   domain: 'countyislandcommunity.com',
   email: 'countyislandcommunity@gmail.com',
   phone: '[CONTACT PHONE]',
-  mail: '[MAILING ADDRESS]',
+  mail: '8715 W. Calle Lejos, Peoria, AZ 85383',
   social: [] as { label: string; href: string }[], // [SOCIAL LINKS]
   // Google Apps Script web app that writes form submissions to the CIC Google Sheet
   // (docs/forms-setup.md). PUBLIC_FORM_ENDPOINT in Vercel overrides it.

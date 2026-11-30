@@ -329,7 +329,7 @@ Every neighbor makes our voice stronger. Joining is [DUES OR FEE INFO].
 
 - **Email:** [CONTACT EMAIL]
 - **Phone:** [CONTACT PHONE]
-- **Mail:** [MAILING ADDRESS]
+- **Mail:** 8715 W. Calle Lejos, Peoria, AZ 85383
 - **Social:** [SOCIAL LINKS]
 
 ### Contact form (spec for build)
