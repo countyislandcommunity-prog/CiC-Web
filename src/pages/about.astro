@@ -1,4 +1,5 @@
 ---
+import { SITE } from '../site';
 import Base from '../layouts/Base.astro';
 import Ph from '../components/Ph.astro';
 ---
@@ -33,6 +34,7 @@ import Ph from '../components/Ph.astro';
       <p>Volunteer coordinators: <Ph v="[BOARD MEMBER NAMES AND ROLES]" /></p>
 
       <div class="btn-row"><a class="btn" href="/get-involved/">Join CIC</a><a class="btn ghost" href="/contact/">Contact us</a></div>
+      <p class="small muted">Phone: {SITE.phone}</p>
     </div>
   </section>
 </Base>

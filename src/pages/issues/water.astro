@@ -1,4 +1,5 @@
 ---
+import { SITE } from '../../site';
 import Issue from '../../layouts/Issue.astro';
 import Ph from '../../components/Ph.astro';
 ---
@@ -19,5 +20,5 @@ import Ph from '../../components/Ph.astro';
     <li>A voice in decisions that affect us.</li>
   </ul>
 
-  <p>Tell us about your water experience. <a href="/contact/?topic=Water">Contact us</a>.</p>
+  <p>Tell us about your water experience. <a href="/contact/?topic=Water">Contact us</a>. Phone: {SITE.phone}.</p>
 </Issue>
