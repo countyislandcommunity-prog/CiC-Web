@@ -79,6 +79,14 @@ export const ISLAND_LIST = [
 export const ISLANDS = ISLAND_LIST.map((i) => `${i.n}. ${i.name} (${i.cross})`);
 
 // Checkbox options for "Which fire and medical services do you currently have?" (see /issues/fire-coverage-options/).
+// Ways to help (matches the Nov 29, 2026 news post). Used on the Join and Contact forms and the Join page.
+export const HELP_OPTIONS = [
+  'Block Captain: reach out to neighbors, gather petition signatures, share information',
+  'Newsletter updates',
+  'Volunteer at events or offer my expertise',
+  'Donate to help offset the costs of bringing the community together',
+];
+
 export const FIRE_SERVICES = [
   'Peoria Fire-Medical subscription (being phased out)',
   'Rural Metro Fire subscription',

@@ -1,9 +1,9 @@
 ---
 import Base from '../layouts/Base.astro';
 import Form from '../components/Form.astro';
-import { SITE, ISLANDS, FIRE_SERVICES } from '../site';
+import { SITE, ISLANDS, FIRE_SERVICES, HELP_OPTIONS } from '../site';
 
-const interests = ['Fire and Medical Coverage', 'Tax Reform', 'Water Issues', 'Staying a County Island', 'Volunteering', 'Events'];
+const interests = ['Fire and Medical Coverage', 'Tax Reform', 'Water Issues', 'Staying a County Island'];
 ---
 <Base title="Get Involved" description="Join County Island Community. Every neighbor makes our voice stronger.">
   <section class="page-head">
@@ -25,7 +25,17 @@ const interests = ['Fire and Medical Coverage', 'Tax Reform', 'Water Issues', 'S
         </div>
         <div class="card"><h3>Talk to your neighbors</h3><p class="muted">Share this site and what you learn.</p></div>
         <div class="card"><h3>Share your story</h3><p class="muted">Send us your bills, stories, and concerns.</p></div>
-        <div class="card"><h3>Volunteer</h3><p class="muted">Seeking volunteer coordinators for each block within each county island.</p></div>
+        <div class="card">
+          <h3>Volunteer</h3>
+          <p class="muted">Seeking volunteer coordinators for each block within each county island. Ways to help:</p>
+          <ul class="small">
+            <li><strong>Block Captains:</strong> reaching out to neighbors, getting petition signatures, and being a conduit of information</li>
+            <li><strong>Newsletter:</strong> signing up for updates</li>
+            <li><strong>Events:</strong> volunteering at events and offering your expertise</li>
+            <li><strong>Donations:</strong> helping offset the costs of bringing the community together</li>
+          </ul>
+          <a class="more" href="#join">Sign up below →</a>
+        </div>
       </div>
 
       <h2 id="join">Sign up</h2>
@@ -68,6 +78,13 @@ const interests = ['Fire and Medical Coverage', 'Tax Reform', 'Water Issues', 'S
           <p class="muted small" style="margin:0 0 8px">Check all that apply. <a href="/issues/fire-coverage-options/" target="_blank" rel="noopener">Find out your current fire coverage</a></p>
           <div class="checks" style="grid-template-columns:1fr">
             {FIRE_SERVICES.map((f) => <label class="check"><input type="checkbox" name="fire_services" value={f} /> {f}</label>)}
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>How would you like to help?</legend>
+          <p class="muted small" style="margin:0 0 8px">Check all that apply.</p>
+          <div class="checks" style="grid-template-columns:1fr">
+            {HELP_OPTIONS.map((h) => <label class="check"><input type="checkbox" name="help" value={h} /> {h}</label>)}
           </div>
         </fieldset>
         <fieldset>
