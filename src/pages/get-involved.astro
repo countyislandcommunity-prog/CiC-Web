@@ -1,6 +1,5 @@
 ---
 import Base from '../layouts/Base.astro';
-import Ph from '../components/Ph.astro';
 import Form from '../components/Form.astro';
 import { SITE, ISLANDS, FIRE_SERVICES } from '../site';
 
@@ -82,7 +81,7 @@ const interests = ['Fire and Medical Coverage', 'Tax Reform', 'Water Issues', 'S
           <textarea id="j-comments" name="comments"></textarea>
         </div>
         <label class="check"><input type="checkbox" name="consent" required /> <span>I agree to receive CIC updates. I can unsubscribe anytime. <span class="req">*</span></span></label>
-        <p class="muted small" style="margin:0">We never sell or share your information. <Ph v={SITE.privacyPolicy} /></p>
+        <p class="muted small" style="margin:0">We never sell or share your information.</p>
       </Form>
     </div>
   </section>
