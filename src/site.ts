@@ -55,6 +55,34 @@ export const ISSUES = [
 
 export const TAGS = ['Health & Safety', 'Tax Reform', 'Water', 'Annexation', 'Events', 'Community'];
 
-export const ISLANDS = Array.from({ length: 13 }, (_, i) => `Island ${i + 1}`);
+// The 13 county islands. Used on the Islands page (blocks and map) and in the forms.
+export const ISLAND_LIST = [
+  { n: 1, lat: 33.756, lng: -112.2018, name: 'Dove Valley / 67th Pocket', cross: 'W. Dove Valley Rd & N. 67th Ave', region: 'Far North Peoria', focus: 'Enclosed residential pockets' },
+  { n: 2, lat: 33.727, lng: -112.2206, name: 'Jomax / 75th Area', cross: 'W. Jomax Rd & N. 75th Ave', region: 'Far North Peoria', focus: 'Fringe expansion zone' },
+  { n: 3, lat: 33.7125, lng: -112.268, name: 'Happy Valley / Lake Pleasant', cross: 'N. Lake Pleasant Pkwy & W. Happy Valley Rd', region: 'North Peoria', focus: 'Large-lot transitional zoning' },
+  { n: 4, lat: 33.698, lng: -112.2376, name: 'Pinnacle Peak / 83rd Corridor', cross: 'W. Pinnacle Peak Rd & N. 83rd Ave', region: 'North Peoria', focus: 'Arterial-adjacent parcels' },
+  { n: 5, lat: 33.6835, lng: -112.2206, name: 'Deer Valley / 75th Pocket', cross: 'W. Deer Valley Rd & N. 75th Ave', region: 'North Peoria', focus: 'Industrial/commercial border' },
+  { n: 6, lat: 33.669, lng: -112.2376, name: 'Beardsley / 83rd Pocket', cross: 'W. Beardsley Rd & N. 83rd Ave', region: 'North Peoria', focus: 'Semi-rural transition parcels' },
+  { n: 7, lat: 33.6545, lng: -112.2291, name: 'Union Hills / 79th Island', cross: 'W. Union Hills Dr & N. 79th Ave', region: 'Central Peoria', focus: 'Classic enclosed island enclave' },
+  { n: 8, lat: 33.64, lng: -112.2465, name: 'Bell Road / 87th Pocket', cross: 'W. Bell Rd & N. 87th Ave', region: 'Central Peoria', focus: 'Commercial corridor custom homes' },
+  { n: 9, lat: 33.6255, lng: -112.2112, name: 'Greenway / 71st Pocket', cross: 'W. Greenway Rd & N. 71st Ave', region: 'Central Peoria', focus: 'Densely surrounded residential cluster' },
+  { n: 10, lat: 33.611, lng: -112.2554, name: 'Thunderbird / 91st Enclave', cross: 'W. Thunderbird Rd & N. 91st Ave', region: 'Central Peoria', focus: 'Loop 101 interface zone' },
+  { n: 11, lat: 33.5965, lng: -112.2554, name: 'Cactus / 91st Pocket', cross: 'W. Cactus Rd & N. 91st Ave', region: 'South Peoria', focus: 'Municipal border transition zone' },
+  { n: 12, lat: 33.582, lng: -112.2206, name: 'Peoria Ave / 75th Pocket', cross: 'W. Peoria Ave & N. 75th Ave', region: 'South Peoria', focus: 'Historic core proximity parcels' },
+  { n: 13, lat: 33.5675, lng: -112.2376, name: 'Olive / 83rd Corridor', cross: 'W. Olive Ave & N. 83rd Ave', region: 'South Peoria', focus: 'Older homesteads ringed by suburbs' },
+];
+
+// Dropdown labels for the forms, e.g. "1. Dove Valley / 67th Pocket (W. Dove Valley Rd & N. 67th Ave)".
+export const ISLANDS = ISLAND_LIST.map((i) => `${i.n}. ${i.name} (${i.cross})`);
+
+// Checkbox options for "Which fire and medical services do you currently have?" (see /issues/fire-coverage-options/).
+export const FIRE_SERVICES = [
+  'Peoria Fire-Medical subscription (being phased out)',
+  'Rural Metro Fire subscription',
+  'Arizona Fire & Medical Authority (AFMA) / North County Fire & Medical',
+  'Fee-for-service (billed by Peoria Fire-Medical if they respond)',
+  'No fire or medical services',
+  'Not sure',
+];
 
 export const tagSlug = (t: string) => t.toLowerCase().replace(/&/g, 'and').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');

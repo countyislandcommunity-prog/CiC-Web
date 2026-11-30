@@ -2,7 +2,7 @@
 import Base from '../layouts/Base.astro';
 import Ph from '../components/Ph.astro';
 import Form from '../components/Form.astro';
-import { SITE } from '../site';
+import { SITE, ISLANDS, FIRE_SERVICES } from '../site';
 
 const topics = ['General', 'Health & Safety', 'Tax Reform', 'Water', 'Annexation', 'Media'];
 ---
@@ -39,6 +39,22 @@ const topics = ['General', 'Health & Safety', 'Tax Reform', 'Water', 'Annexation
             <label for="c-email">Email <span class="req">*</span></label>
             <input id="c-email" name="email" type="email" required autocomplete="email" />
           </div>
+          <div class="field">
+            <label for="c-island">Which county island do you live in?</label>
+            <select id="c-island" name="island">
+              <option value="">Choose one</option>
+              {ISLANDS.map((i) => <option>{i}</option>)}
+              <option>Not sure</option>
+              <option>I don't live in a county island</option>
+            </select>
+          </div>
+          <fieldset>
+            <legend>Which fire and medical services do you currently have?</legend>
+            <p class="muted small" style="margin:0 0 8px">Check all that apply. <a href="/issues/fire-coverage-options/">What do these mean?</a></p>
+            <div class="checks" style="grid-template-columns:1fr">
+              {FIRE_SERVICES.map((f) => <label class="check"><input type="checkbox" name="fire_services" value={f} /> {f}</label>)}
+            </div>
+          </fieldset>
           <div class="field">
             <label for="c-topic">Topic</label>
             <select id="c-topic" name="topic">

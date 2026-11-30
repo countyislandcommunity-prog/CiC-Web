@@ -2,7 +2,7 @@
 import Base from '../layouts/Base.astro';
 import Ph from '../components/Ph.astro';
 import Form from '../components/Form.astro';
-import { SITE, ISLANDS } from '../site';
+import { SITE, ISLANDS, FIRE_SERVICES } from '../site';
 
 const interests = ['Health & Safety', 'Tax Reform', 'Water Issues', 'Staying a County Island', 'Volunteering', 'Events'];
 ---
@@ -52,7 +52,7 @@ const interests = ['Health & Safety', 'Tax Reform', 'Water Issues', 'Staying a C
             <input id="j-city" name="city_zip" type="text" required />
           </div>
           <div class="field">
-            <label for="j-island">Your island</label>
+            <label for="j-island">Which county island do you live in?</label>
             <select id="j-island" name="island">
               <option value="">Choose one</option>
               {ISLANDS.map((i) => <option>{i}</option>)}
@@ -60,6 +60,13 @@ const interests = ['Health & Safety', 'Tax Reform', 'Water Issues', 'Staying a C
             </select>
           </div>
         </div>
+        <fieldset>
+          <legend>Which fire and medical services do you currently have?</legend>
+          <p class="muted small" style="margin:0 0 8px">Check all that apply. <a href="/issues/fire-coverage-options/">What do these mean?</a></p>
+          <div class="checks" style="grid-template-columns:1fr">
+            {FIRE_SERVICES.map((f) => <label class="check"><input type="checkbox" name="fire_services" value={f} /> {f}</label>)}
+          </div>
+        </fieldset>
         <fieldset>
           <legend>Interests</legend>
           <div class="checks">
