@@ -81,7 +81,6 @@ export const FIRE_SERVICES = [
   'Rural Metro Fire subscription',
   'Arizona Fire & Medical Authority (AFMA) / North County Fire & Medical',
   'Fee-for-service (billed by Peoria Fire-Medical if they respond)',
-  'No fire or medical services',
   'Not sure',
 ];
 
