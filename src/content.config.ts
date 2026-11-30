@@ -10,6 +10,8 @@ const news = defineCollection({
     summary: z.string(),
     image: z.string().optional(),
     tags: z.array(z.string()).default([]),
+    // true = show the whole article in the news list, not just the summary.
+    full: z.boolean().default(false),
   }),
 });
 

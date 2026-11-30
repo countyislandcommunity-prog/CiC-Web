@@ -4,6 +4,7 @@ date: 2026-11-29
 author: CIC Volunteers
 summary: The City of Peoria has stopped accepting fire service subscriptions for county islands. Many of us are facing a critical service gap, and we want to hear from you.
 tags: [Fire and Medical Services]
+full: true
 ---
 
 The City of Peoria has stopped accepting fire service subscriptions for county islands and will only cover those property owners with time remaining on their subscriptions.
