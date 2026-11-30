@@ -4,7 +4,7 @@ export const SITE = {
   short: 'CIC',
   domain: 'countyislandcommunity.com',
   email: 'countyislandcommunity@gmail.com',
-  phone: '[CONTACT PHONE]',
+  phone: 'Coming soon',
   mail: '8715 W. Calle Lejos, Peoria, AZ 85383',
   social: [] as { label: string; href: string }[], // [SOCIAL LINKS]
   // Google Apps Script web app that writes form submissions to the CIC Google Sheet

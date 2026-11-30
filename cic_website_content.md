@@ -328,7 +328,7 @@ Every neighbor makes our voice stronger. Joining is [DUES OR FEE INFO].
 ## Get in touch
 
 - **Email:** [CONTACT EMAIL]
-- **Phone:** [CONTACT PHONE]
+- **Phone:** Coming soon
 - **Mail:** 8715 W. Calle Lejos, Peoria, AZ 85383
 - **Social:** [SOCIAL LINKS]
 
