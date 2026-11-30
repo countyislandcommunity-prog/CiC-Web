@@ -161,7 +161,7 @@ Have another concern? [Tell us](#contact).
 When you call 911, you want help fast. Many island residents are asking: who is coming, and how is it paid for?
 
 ### What has happened
-- Peoria proposed a fire district for the islands. [FIRE VOTE DETAILS] [VERIFY]
+- Peoria proposed a fire district for the islands. Read what happened at the October 21, 2026 county hearing (/issues/fire-district-hearing/).
 - Many residents spoke out against that plan.
 - After that, the Pinnacle Peak fire subscription option was pulled on or around [SUBSCRIPTION END DATE]. [VERIFY]
 - Residents signed a petition asking for coverage. [PETITION COUNT] signatures so far. [VERIFY]
