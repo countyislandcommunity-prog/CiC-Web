@@ -9,7 +9,7 @@ export const SITE = {
   // Leave href out to show a group by name only (no link).
   social: [
     { label: 'Facebook group', href: 'https://www.facebook.com/groups/1141649238722590/' },
-    { label: 'Nextdoor: County Island Community' },
+    { label: 'Nextdoor group', href: 'https://nextdoor.com/g/5n1rpj06m/' },
   ] as { label: string; href?: string }[],
   // Google Apps Script web app that writes form submissions to the CIC Google Sheet
   // (docs/forms-setup.md). PUBLIC_FORM_ENDPOINT in Vercel overrides it.
