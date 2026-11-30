@@ -7,7 +7,7 @@ tags: [Fire and Medical Services]
 full: true
 ---
 
-The City of Peoria has stopped accepting new fire service subscriptions for county islands. Existing subscriptions will be honored only until they expire. **Many of us are facing a critical gap in fire and medical coverage.**
+The City of Peoria has stopped accepting new fire service subscriptions for county islands. Existing subscriptions will be honored only until they expire. ([Read the City of Peoria letter](/issues/city-subscription-notice/).) **Many of us are facing a critical gap in fire and medical coverage.**
 
 There are several possible options for our community, and we want your input before deciding which to pursue.
 

@@ -195,6 +195,9 @@ a.card:hover { transform: translateY(-2px); box-shadow: 0 10px 24px rgba(59,42,3
 .post-full { margin-top: 8px; }
 .post-full h2 { font-size: 1.2rem; margin-top: 20px; }
 
+.letter-copy { margin: 16px 0 24px; }
+.letter-copy p, .letter-copy li { font-size: 1rem; }
+
 /* Gallery */
 .gallery-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 20px; }
 .gallery-item { margin: 0; }
