@@ -50,7 +50,7 @@ export const ANNOUNCEMENT = {
 
 // tag: the news tag whose posts are listed on the issue page.
 export const ISSUES = [
-  { slug: 'health-safety', title: 'Fire and Medical Services', tag: 'Fire and Medical Services', blurb: 'Reliable fire and EMS coverage for every home.' },
+  { slug: 'health-safety', title: 'Fire and Medical Services', tag: 'Fire and Medical Services', blurb: 'Reliable fire and Emergency Medical Services coverage for every home.' },
   { slug: 'tax-reform', title: 'Tax Reform', tag: 'Tax Reform', blurb: 'Clear answers about city sales tax charged to county island residents.' },
   { slug: 'water', title: 'Water', tag: 'Water', blurb: 'Dependable, fair water service.' },
   { slug: 'staying-a-county-island', title: 'Staying a County Island', tag: 'Annexation', blurb: 'Our choice, our voice.' },
