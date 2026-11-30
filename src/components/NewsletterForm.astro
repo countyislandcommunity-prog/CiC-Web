@@ -1,13 +1,12 @@
 ---
 import Form from './Form.astro';
-import Ph from './Ph.astro';
 import { SITE, ISLANDS } from '../site';
 ---
 <section class="section alt" id="newsletter">
   <div class="container narrow">
     <p class="eyebrow">Newsletter</p>
     <h2>Get island news in your inbox</h2>
-    <p class="muted">Sent <Ph v={SITE.newsletterFrequency} />. No spam.</p>
+    <p class="muted">No spam. Unsubscribe anytime.</p>
     <Form name="newsletter" submit="Subscribe" success="You're subscribed. Thanks for staying connected!">
       <div class="row-2">
         <div class="field">
