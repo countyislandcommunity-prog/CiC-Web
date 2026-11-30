@@ -50,7 +50,7 @@ const topics = ['General', 'Fire and Medical Coverage', 'Tax Reform', 'Water', '
           </div>
           <fieldset>
             <legend>Which fire and medical services do you currently have?</legend>
-            <p class="muted small" style="margin:0 0 8px">Check all that apply. <a href="/issues/fire-coverage-options/" target="_blank" rel="noopener">Find out your current fire coverage</a></p>
+            <p class="muted small" style="margin:0 0 8px">Check all that apply. <a href="/issues/fire-coverage-options/" target="_blank" rel="noopener">Find out who provides your fire and medical services</a></p>
             <div class="checks" style="grid-template-columns:1fr">
               {FIRE_SERVICES.map((f) => <label class="check"><input type="checkbox" name="fire_services" value={f} /> {f}</label>)}
             </div>
