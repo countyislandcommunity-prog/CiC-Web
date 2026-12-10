@@ -41,11 +41,11 @@ export const NAV = [
 // Alert bar above the header. It hides itself after `until` (end of that day, Arizona time),
 // and visitors can close it. Set `text: ''` to turn it off.
 export const ANNOUNCEMENT = {
-  text: "Join us Saturday, Nov. 7 at the farmers market across from Campbell's restaurant to talk about the issues affecting the county islands.",
-  short: "Join us Sat., Nov. 7 at the farmers market across from Campbell's.",
+  text: "Join us Saturday, Dec. 19 at Campbell's Farmers Market (9098 W. Pinnacle Peak Rd.) to talk about the issues affecting the county islands.",
+  short: "Join us Sat., Dec. 19 at Campbell's Farmers Market.",
   linkText: 'Learn more',
   href: '/get-involved/',
-  until: '2026-11-07',
+  until: '2026-12-19',
 };
 
 // tag: the news tag whose posts are listed on the issue page.

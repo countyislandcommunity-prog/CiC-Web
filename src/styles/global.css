@@ -315,6 +315,9 @@ fieldset { border: 1px solid var(--line); border-radius: 10px; padding: 12px 16p
 .site-footer .ph { background: rgba(255,240,179,.18); color: #FFE9A8; }
 .site-footer .bottom { border-top: 1px solid rgba(255,255,255,.12); margin-top: 32px; padding-top: 20px; font-size: .9rem; }
 
+.meet-list { padding-left: 18px; margin: 0 0 12px; }
+.meet-list li { margin-bottom: 6px; }
+
 /* Phone-friendly tweaks */
 @media (max-width: 620px) {
   .site-header .container { min-height: 64px; gap: 10px; }
