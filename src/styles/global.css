@@ -70,8 +70,9 @@ li { margin-bottom: .35em; }
 .brand:hover { color: #fff; }
 .brand img { width: auto; height: 48px; }
 .brand-name { font-family: var(--font-head); font-weight: 600; font-size: 1.25rem; line-height: 1.1; }
-.brand-name small { display: block; font-family: var(--font-body); font-weight: 400; font-size: .78rem; color: var(--tan-light); letter-spacing: .02em; }
+.brand-name small { display: block; max-width: 250px; font-family: var(--font-body); font-weight: 400; font-size: .78rem; color: var(--tan-light); letter-spacing: .02em; }
 .nav { display: flex; align-items: center; gap: 2px; }
+.nav a { white-space: nowrap; }
 .nav a {
   text-decoration: none; color: #F4E8DA; font-weight: 600; font-size: 1rem;
   padding: 8px 12px; border-radius: 999px;
