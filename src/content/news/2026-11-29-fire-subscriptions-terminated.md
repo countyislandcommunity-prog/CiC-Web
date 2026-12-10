@@ -27,4 +27,10 @@ As property owners in these 13 county islands, we have a voice. [Sign up](/get-i
 
 ## Save the date
 
-A town hall is planned for late December or early January. Details will be posted here, shared in our social media groups, and sent to everyone who [signs up](/get-involved/) or [contacts us](/contact/).
+**Upcoming town hall**
+
+- **When:** Saturday, February 6, 2027, at 2:30 PM
+- **Where:** Campbell's Farmers Market, 9098 W. Pinnacle Peak Rd., Peoria, AZ 85383
+- **Bring a lawn chair!**
+
+Further details will be shared across social media, community groups, and directly with newsletter subscribers. To get updates, [sign up](/get-involved/) or [contact us](/contact/). You can also [view, print, or share the flyer](/flyer/).
