@@ -196,7 +196,7 @@ a.card:hover { transform: translateY(-2px); box-shadow: 0 10px 24px rgba(19,41,7
 @media (max-width: 760px) { .neighbor-letter { grid-template-columns: 1fr; } .neighbor-letter-side { position: static; } }
 
 .post-full { margin-top: 8px; }
-.post-full h2 { font-size: 1.2rem; margin-top: 20px; }
+.post-full h2 { margin-top: 24px; }
 
 .letter-copy { margin: 16px 0 24px; }
 .letter-copy p, .letter-copy li { font-size: 1rem; }
@@ -240,7 +240,7 @@ details {
   background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 0 20px; margin-bottom: 12px;
 }
 summary {
-  cursor: pointer; font-weight: 700; padding: 16px 0; list-style: none; display: flex; justify-content: space-between; gap: 12px;
+  cursor: pointer; font-family: var(--font-head); font-weight: 600; font-size: 1.3rem; line-height: 1.25; color: var(--ink); padding: 16px 0; list-style: none; display: flex; justify-content: space-between; gap: 12px;
 }
 summary::-webkit-details-marker { display: none; }
 summary::after { content: '+'; font-size: 1.4rem; line-height: 1; color: var(--terracotta); }
