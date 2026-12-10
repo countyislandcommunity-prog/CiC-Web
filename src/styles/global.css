@@ -342,3 +342,6 @@ fieldset { border: 1px solid var(--line); border-radius: 10px; padding: 12px 16p
   .checks input[type=checkbox] { width: 22px; height: 22px; }
   .map-frame { padding: 14px; }
 }
+
+/* Keep jump-to links from hiding under the sticky header */
+[id] { scroll-margin-top: 84px; }
