@@ -117,6 +117,7 @@ li { margin-bottom: .35em; }
 }
 .hero .container { display: grid; grid-template-columns: 1fr 1.6fr; gap: 56px; align-items: center; }
 .hero h1 { color: #fff; }
+.hero-org { font-family: var(--font-head); font-weight: 600; font-size: clamp(1.5rem, 3vw, 2rem); line-height: 1.15; color: #fff; margin: 0 0 .45em; }
 .hero .eyebrow { color: var(--tan-light); }
 .hero .lead { color: #fff; }
 .hero p { color: #FCEFE4; }
