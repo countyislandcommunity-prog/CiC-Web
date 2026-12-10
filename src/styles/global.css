@@ -207,7 +207,7 @@ a.card:hover { transform: translateY(-2px); box-shadow: 0 10px 24px rgba(19,41,7
 .flyer-card h3 { margin-top: 2px; }
 .flyer-actions { display: flex; flex-wrap: wrap; gap: 10px; margin: 18px 0 8px; }
 .flyer-actions button { font: inherit; cursor: pointer; }
-.flyer-pages { display: grid; gap: 24px; }
+.flyer-pages { display: grid; gap: 24px; max-width: 640px; }
 .flyer-pages img { width: 100%; height: auto; display: block; border: 1px solid rgba(0,0,0,.12); border-radius: 4px; box-shadow: 0 4px 16px rgba(19,41,75,.12); background: #fff; }
 @media (max-width: 600px) { .flyer-card { grid-template-columns: 1fr; } .flyer-thumb { max-width: 220px; } }
 
