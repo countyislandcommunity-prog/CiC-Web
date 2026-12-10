@@ -198,6 +198,12 @@ a.card:hover { transform: translateY(-2px); box-shadow: 0 10px 24px rgba(59,42,3
 .letter-copy { margin: 16px 0 24px; }
 .letter-copy p, .letter-copy li { font-size: 1rem; }
 
+/* Flyer card */
+.flyer-card { display: grid; grid-template-columns: 180px 1fr; gap: 24px; align-items: start; background: var(--surface, #fff); border: 1px solid rgba(0,0,0,.1); border-radius: 12px; padding: 20px; margin: 8px 0 28px; }
+.flyer-thumb img { width: 100%; height: auto; display: block; border: 1px solid rgba(0,0,0,.12); border-radius: 4px; box-shadow: 0 2px 8px rgba(0,0,0,.08); }
+.flyer-card h3 { margin-top: 2px; }
+@media (max-width: 600px) { .flyer-card { grid-template-columns: 1fr; } .flyer-thumb { max-width: 220px; } }
+
 /* Gallery */
 .gallery-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 20px; }
 .gallery-item { margin: 0; }
