@@ -60,7 +60,7 @@ export const TAGS = ['Fire and Medical Services', 'Tax Reform', 'Water', 'Annexa
 
 // The 13 county islands. Used on the County Islands page (blocks and map) and in the forms.
 export const ISLAND_LIST = [
-  { n: 1, lat: 33.755, lng: -112.221, name: '303 Corridor', cross: 'the Loop 303 corridor, N. 75th Ave & W. Jomax Rd, north of Happy Valley Rd', region: 'Far North Peoria', focus: 'Enclosed residential pockets' },
+  { n: 1, lat: 33.755, lng: -112.221, name: '303 Corridor', cross: 'the Loop 303 corridor, north of Happy Valley Rd', region: 'Far North Peoria', focus: 'Enclosed residential pockets' },
   { n: 2, lat: 33.739, lng: -112.25, name: 'Jomax Rd / Lake Pleasant Rd', cross: 'W. Jomax Rd & Lake Pleasant Rd', region: 'Far North Peoria', focus: 'Fringe expansion zone' },
   { n: 3, lat: 33.7125, lng: -112.268, name: 'Happy Valley / Lake Pleasant', cross: 'N. Lake Pleasant Pkwy & W. Happy Valley Rd', region: 'North Peoria', focus: 'Large-lot transitional zoning' },
   { n: 4, lat: 33.698, lng: -112.2376, name: 'Pinnacle Peak / 83rd Corridor', cross: 'W. Pinnacle Peak Rd & N. 83rd Ave', region: 'North Peoria', focus: 'Arterial-adjacent parcels' },
