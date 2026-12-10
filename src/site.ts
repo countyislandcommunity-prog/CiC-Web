@@ -60,7 +60,7 @@ export const TAGS = ['Fire and Medical Services', 'Tax Reform', 'Water', 'Annexa
 
 // The 13 county islands. Used on the County Islands page (blocks and map) and in the forms.
 export const ISLAND_LIST = [
-  { n: 1, lat: 33.756, lng: -112.2018, name: 'Dove Valley / 67th Pocket', cross: 'W. Dove Valley Rd & N. 67th Ave', region: 'Far North Peoria', focus: 'Enclosed residential pockets' },
+  { n: 1, lat: 33.755, lng: -112.221, name: '303 Corridor', cross: 'the Loop 303 corridor, N. 75th Ave & W. Jomax Rd, north of Happy Valley Rd', region: 'Far North Peoria', focus: 'Enclosed residential pockets' },
   { n: 2, lat: 33.727, lng: -112.2206, name: 'Jomax / 75th Area', cross: 'W. Jomax Rd & N. 75th Ave', region: 'Far North Peoria', focus: 'Fringe expansion zone' },
   { n: 3, lat: 33.7125, lng: -112.268, name: 'Happy Valley / Lake Pleasant', cross: 'N. Lake Pleasant Pkwy & W. Happy Valley Rd', region: 'North Peoria', focus: 'Large-lot transitional zoning' },
   { n: 4, lat: 33.698, lng: -112.2376, name: 'Pinnacle Peak / 83rd Corridor', cross: 'W. Pinnacle Peak Rd & N. 83rd Ave', region: 'North Peoria', focus: 'Arterial-adjacent parcels' },
@@ -75,7 +75,7 @@ export const ISLAND_LIST = [
   { n: 13, lat: 33.5675, lng: -112.2376, name: 'Olive / 83rd Corridor', cross: 'W. Olive Ave & N. 83rd Ave', region: 'South Peoria', focus: 'Older homesteads ringed by suburbs' },
 ];
 
-// Dropdown labels for the forms, e.g. "1. Dove Valley / 67th Pocket (W. Dove Valley Rd & N. 67th Ave)".
+// Dropdown labels for the forms, e.g. "2. Jomax / 75th Area (W. Jomax Rd & N. 75th Ave)".
 export const ISLANDS = ISLAND_LIST.map((i) => `${i.n}. ${i.name} (${i.cross})`);
 
 // Checkbox options for "Which fire and medical services do you currently have?" (see /issues/fire-coverage-options/).
