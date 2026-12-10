@@ -1,0 +1,37 @@
+---
+// Eye-catching flyer box with View / Download / Share buttons.
+const pdf = '/files/cic-flyer-fire-medical-update.pdf';
+---
+<div class="flyer-share">
+  <a href="/flyer/" class="flyer-thumb"><img src="/images/cic-flyer-page1.jpg" alt="Page one of the County Island Community Fire and Emergency Medical Services Update flyer" width="1591" height="2059" loading="lazy" /></a>
+  <div>
+    <p class="eyebrow">Something is happening in the county islands</p>
+    <h2>Your fire and medical coverage is changing. Come find out what's next.</h2>
+    <p>Peoria has stopped selling fire subscriptions to county island homes, and neighbors are coming together to find a solution. Get the facts, ask your questions, and meet the people working on it:</p>
+    <ul class="meet-list">
+      <li><strong>Stop by the farmers market:</strong> Saturday, December 19, at Campbell's Farmers Market, 9098 W. Pinnacle Peak Rd.</li>
+      <li><strong>Join us at the town hall:</strong> Saturday, February 6, 2027, at 1:30 PM, same location</li>
+    </ul>
+    <p class="small muted">Read the flyer, print a few copies, and pass it along to your neighbors.</p>
+    <div class="flyer-actions">
+      <a class="btn" href={pdf} target="_blank" rel="noopener">Open the flyer (PDF)</a>
+      <a class="btn ghost" href={pdf} download="County Island Community Flyer.pdf">Download to print</a>
+      <button class="btn ghost js-share-flyer" type="button">Share this link</button>
+    </div>
+    <p class="muted small js-share-msg" aria-live="polite">Link to share: <strong>countyislandcommunity.com/flyer</strong></p>
+  </div>
+</div>
+<script>
+  const url = 'https://www.countyislandcommunity.com/flyer/';
+  document.querySelectorAll<HTMLButtonElement>('.js-share-flyer').forEach((btn) => {
+    const msg = btn.closest('.flyer-share')?.querySelector('.js-share-msg');
+    btn.addEventListener('click', async () => {
+      if (navigator.share) {
+        try { await navigator.share({ title: 'County Island Community flyer', text: 'Fire & Emergency Medical Services Update for Peoria county island neighbors', url }); } catch {}
+        return;
+      }
+      try { await navigator.clipboard.writeText(url); if (msg) msg.textContent = 'Link copied! Paste it into a text, email, or post.'; }
+      catch { if (msg) msg.textContent = 'Copy this link to share: ' + url; }
+    });
+  });
+</script>

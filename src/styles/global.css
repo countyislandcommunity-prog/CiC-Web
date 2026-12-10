@@ -318,6 +318,12 @@ fieldset { border: 1px solid var(--line); border-radius: 10px; padding: 12px 16p
 .meet-list { padding-left: 18px; margin: 0 0 12px; }
 .meet-list li { margin-bottom: 6px; }
 
+.flyer-share { display: grid; grid-template-columns: 220px 1fr; gap: 28px; align-items: start; background: #fff; border: 2px solid var(--terracotta); border-top-width: 8px; border-radius: var(--radius); padding: 24px; margin: 0 0 36px; box-shadow: 0 6px 24px rgba(19,41,75,.10); }
+.flyer-share .eyebrow { color: var(--terracotta); }
+.flyer-share h2 { margin-bottom: .4em; }
+.flyer-share .flyer-thumb img { width: 100%; height: auto; display: block; border: 1px solid rgba(0,0,0,.12); border-radius: 4px; box-shadow: 0 2px 8px rgba(0,0,0,.08); }
+@media (max-width: 760px) { .flyer-share { grid-template-columns: 1fr; } .flyer-share .flyer-thumb { max-width: 200px; } }
+
 /* Phone-friendly tweaks */
 @media (max-width: 620px) {
   .site-header .container { min-height: 64px; gap: 10px; }
