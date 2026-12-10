@@ -1,0 +1,46 @@
+---
+import Base from '../layouts/Base.astro';
+const files = [
+  { href: '/files/logo/cic-logo-print.pdf', label: 'Print-ready PDF', note: 'Best for print shops: banners, signs, shirts, flyers. Sharp at any size.', name: 'CIC logo (print).pdf' },
+  { href: '/files/logo/cic-logo.svg', label: 'SVG (vector)', note: 'For designers and design apps like Canva or Adobe. Sharp at any size.', name: 'CIC logo.svg' },
+  { href: '/files/logo/cic-logo-transparent.png', label: 'PNG, clear background', note: 'Large image (2260 × 2919) for documents, slides, and social media. Sits cleanly on any color.', name: 'CIC logo (clear background).png' },
+  { href: '/files/logo/cic-logo-white-background.jpg', label: 'JPG, white background', note: 'Large image (2600 × 3200) for email, Word documents, and simple printing.', name: 'CIC logo (white background).jpg' },
+];
+---
+<Base title="Logo downloads" description="Download the County Island Community logo for banners, signs, flyers, and other materials.">
+  <section class="page-head">
+    <div class="container narrow">
+      <p class="eyebrow">Logo downloads</p>
+      <h1>County Island Community logo</h1>
+      <p class="lead">Free for neighbors and volunteers to use on banners, signs, flyers, and other materials that support the County Island Community.</p>
+    </div>
+  </section>
+  <section class="section" style="padding-top:8px">
+    <div class="container narrow">
+      <div class="logo-kit">
+        <div class="logo-kit-art"><img src="/images/cic-crest.svg" alt="County Island Community logo" width="236" height="300" /></div>
+        <ul class="logo-files">
+          {files.map((f) => (
+            <li>
+              <div><strong>{f.label}</strong><p class="small muted">{f.note}</p></div>
+              <a class="btn" href={f.href} download={f.name}>Download</a>
+            </li>
+          ))}
+        </ul>
+      </div>
+      <h2>Logo colors</h2>
+      <div class="swatch-row">
+        <div class="swatch"><span style="background:#13294B"></span><strong>Navy</strong><br /><span class="small muted">#13294B · RGB 19, 41, 75</span></div>
+        <div class="swatch"><span style="background:#E0875A"></span><strong>Orange</strong><br /><span class="small muted">#E0875A · RGB 224, 135, 90</span></div>
+        <div class="swatch"><span style="background:#fff;border:1px solid var(--line)"></span><strong>White</strong><br /><span class="small muted">#FFFFFF</span></div>
+      </div>
+      <h2>Please keep in mind</h2>
+      <ul>
+        <li>Use the logo as is. Please don't stretch it, recolor it, or change the wording.</li>
+        <li>Leave some empty space around it so it stands out.</li>
+        <li>For large banners or signs, send the print shop the PDF or SVG file. Those stay sharp at any size.</li>
+      </ul>
+      <p>Need something else, like a one-color version for a shirt? <a href="/contact/">Contact us</a>.</p>
+    </div>
+  </section>
+</Base>
